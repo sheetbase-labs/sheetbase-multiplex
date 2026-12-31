@@ -1,0 +1,84 @@
+{
+  "name": "sheetbase-multiplex",
+  "version": "0.1.0",
+  "description": "Split panes, tabs and saved layouts for the pages your React app already has. Works with TanStack Router, TanStack Start and Next.",
+  "type": "module",
+  "keywords": [
+    "react",
+    "panes",
+    "split-view",
+    "tabs",
+    "workspace",
+    "tanstack-router",
+    "tanstack-start",
+    "nextjs"
+  ],
+  "homepage": "https://github.com/sheetbase-labs/sheetbase-multiplex#readme",
+  "bugs": "https://github.com/sheetbase-labs/sheetbase-multiplex/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sheetbase-labs/sheetbase-multiplex.git"
+  },
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "exports": {
+    ".": "./dist/index.js",
+    "./core": "./dist/core/index.js",
+    "./tanstack": "./dist/tanstack.js",
+    "./next": "./dist/next.js",
+    "./next/boot": "./dist/next-boot.js",
+    "./styles.css": "./dist/styles.css",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "CHANGELOG.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "workspaces": [
+    "examples/*"
+  ],
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:examples": "npm run build --workspaces --if-present",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p examples/tanstack-start && tsc --noEmit -p examples/next",
+    "lint": "biome ci .",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "check:package": "publint --strict && node scripts/check-package.mjs",
+    "prepack": "npm run build"
+  },
+  "peerDependencies": {
+    "@tanstack/react-router": ">=1.130.0",
+    "next": ">=15.0.0",
+    "react": ">=19.0.0",
+    "react-dom": ">=19.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@tanstack/react-router": {
+      "optional": true
+    },
+    "next": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.12",
+    "@playwright/test": "^1.63.0",
+    "@tanstack/react-router": "^1.172.1",
+    "@testing-library/react": "^16.3.3",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "jsdom": "^31.3.0",
+    "next": "^16.5.3",
+    "publint": "^0.3.25",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  }
+}
