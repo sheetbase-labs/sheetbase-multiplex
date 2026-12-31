@@ -16,9 +16,15 @@ a reload. Your routes do not change.
 
 ## Set up
 
+It is not on npm yet. Install it from its [release](https://github.com/sheetbase-labs/sheetbase-multiplex/releases),
+which needs no account or token:
+
 ```sh
-npm install sheetbase-multiplex
+npm install https://github.com/sheetbase-labs/sheetbase-multiplex/releases/download/v0.1.0/sheetbase-multiplex-0.1.0.tgz
 ```
+
+pnpm, Yarn and Bun take the same link. To update, install the link of a newer
+release.
 
 ### TanStack Router and Start
 
@@ -213,8 +219,8 @@ npx playwright install chromium && npm run test:e2e
 `examples/tanstack-start` and `examples/next` are the same small app. The browser
 tests run every journey on both.
 
-To release, set the version, note it in the changelog, and push a tag such as
-`v0.2.0`.
+To release, set the version in `package.json`, change the link above, note it in the
+changelog, and push a tag such as `v0.2.0`. That makes the GitHub release.
 
 ## Licence
 
