@@ -2,6 +2,7 @@
   "name": "sheetbase-multiplex",
   "version": "0.1.0",
   "description": "Split panes, tabs and saved layouts for the pages your React app already has. Works with TanStack Router, TanStack Start and Next.",
+  "license": "AGPL-3.0-or-later",
   "type": "module",
   "keywords": [
     "react",
