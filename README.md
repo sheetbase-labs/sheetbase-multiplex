@@ -215,3 +215,8 @@ tests run every journey on both.
 
 To release, set the version, note it in the changelog, and push a tag such as
 `v0.2.0`.
+
+## Licence
+
+[AGPL-3.0-or-later](LICENSE). If you change this package or build it into an app
+that people use over a network, the licence asks you to offer them the source.
